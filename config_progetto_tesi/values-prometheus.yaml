@@ -1,0 +1,39 @@
+fullnameOverride: "prometheus"
+
+alertmanager:
+  enabled: false
+
+server:
+  service: 
+    enabled: true
+    servicePort: 9090
+  global:
+    scrape_interval: 1m
+  persistentVolume:
+    enabled: true
+    size: 8Gi
+    storageClass: "rook-ceph-block"
+  resources:
+    limits:
+      cpu: 500m
+      memory: 1Gi
+    requests:
+      cpu: 500m
+      memory: 1Gi
+
+#   serviceMonitor:
+#     interval: 30s
+  
+# kubelet:
+#   serviceMonitor:
+#     interval: 30s
+
+# kubeApiServer:
+#   serviceMonitor:
+#     interval: 30s
+
+# operator:
+#   serviceMonitor:
+#     interval: 30s
+
+# server:

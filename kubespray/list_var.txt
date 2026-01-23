@@ -1,0 +1,723 @@
+{
+    "access_ip": "10.10.1.36",
+    "access_ip6": "",
+    "access_ip_v4": "10.10.1.36",
+    "access_ip_v6": "",
+    "allow_unsupported_distribution_setup": false,
+    "ansible_all_ipv4_addresses": [
+        {
+            "__ansible_unsafe": "169.254.25.10"
+        },
+        {
+            "__ansible_unsafe": "192.168.32.1"
+        },
+        {
+            "__ansible_unsafe": "192.168.32.3"
+        },
+        {
+            "__ansible_unsafe": "192.168.35.172"
+        },
+        {
+            "__ansible_unsafe": "192.168.40.147"
+        },
+        {
+            "__ansible_unsafe": "192.168.38.100"
+        },
+        {
+            "__ansible_unsafe": "192.168.35.239"
+        },
+        {
+            "__ansible_unsafe": "192.168.42.223"
+        },
+        {
+            "__ansible_unsafe": "192.168.43.248"
+        },
+        {
+            "__ansible_unsafe": "192.168.42.107"
+        },
+        {
+            "__ansible_unsafe": "192.168.35.109"
+        },
+        {
+            "__ansible_unsafe": "192.168.36.78"
+        },
+        {
+            "__ansible_unsafe": "192.168.36.131"
+        },
+        {
+            "__ansible_unsafe": "192.168.33.235"
+        },
+        {
+            "__ansible_unsafe": "192.168.37.184"
+        },
+        {
+            "__ansible_unsafe": "192.168.38.96"
+        },
+        {
+            "__ansible_unsafe": "192.168.33.89"
+        },
+        {
+            "__ansible_unsafe": "192.168.39.162"
+        },
+        {
+            "__ansible_unsafe": "192.168.34.97"
+        },
+        {
+            "__ansible_unsafe": "192.168.42.177"
+        },
+        {
+            "__ansible_unsafe": "192.168.34.47"
+        },
+        {
+            "__ansible_unsafe": "192.168.47.9"
+        },
+        {
+            "__ansible_unsafe": "192.168.36.114"
+        },
+        {
+            "__ansible_unsafe": "192.168.41.136"
+        },
+        {
+            "__ansible_unsafe": "192.168.34.30"
+        },
+        {
+            "__ansible_unsafe": "192.168.37.165"
+        },
+        {
+            "__ansible_unsafe": "10.10.1.36"
+        },
+        {
+            "__ansible_unsafe": "10.10.1.101"
+        },
+        {
+            "__ansible_unsafe": "192.168.48.0"
+        },
+        {
+            "__ansible_unsafe": "192.168.48.1"
+        },
+        {
+            "__ansible_unsafe": "10.10.0.122"
+        }
+    ],
+    "ansible_all_ipv6_addresses": [
+        {
+            "__ansible_unsafe": "fe80::f816:3eff:fe98:b931"
+        },
+        {
+            "__ansible_unsafe": "fe80::4801:43ff:fe6d:30ae"
+        },
+        {
+            "__ansible_unsafe": "fe80::e4f2:d9ff:fe53:84e1"
+        },
+        {
+            "__ansible_unsafe": "fe80::f816:3eff:fe34:b87c"
+        },
+        {
+            "__ansible_unsafe": "fe80::9c89:52ff:fe81:66f7"
+        },
+        {
+            "__ansible_unsafe": "fe80::bc00:cfff:feb7:3d43"
+        }
+    ],
+    "ansible_apparmor": {
+        "status": {
+            "__ansible_unsafe": "disabled"
+        }
+    },
+    "ansible_architecture": {
+        "__ansible_unsafe": "x86_64"
+    },
+    "ansible_cmdline": {
+        "BOOT_IMAGE": {
+            "__ansible_unsafe": "(hd0,gpt3)/vmlinuz-5.14.0-427.20.1.el9_4.x86_64"
+        },
+        "console": {
+            "__ansible_unsafe": "ttyS0,115200n8"
+        },
+        "crashkernel": {
+            "__ansible_unsafe": "auto"
+        },
+        "net.ifnames": {
+            "__ansible_unsafe": "0"
+        },
+        "no_timer_check": true,
+        "root": {
+            "__ansible_unsafe": "UUID=6fdeada6-252f-4926-8c57-6de3f42a467a"
+        }
+    },
+    "ansible_date_time": {
+        "date": {
+            "__ansible_unsafe": "2026-01-21"
+        },
+        "day": {
+            "__ansible_unsafe": "21"
+        },
+        "epoch": {
+            "__ansible_unsafe": "1769006936"
+        },
+        "epoch_int": {
+            "__ansible_unsafe": "1769006936"
+        },
+        "hour": {
+            "__ansible_unsafe": "14"
+        },
+        "iso8601": {
+            "__ansible_unsafe": "2026-01-21T14:48:56Z"
+        },
+        "iso8601_basic": {
+            "__ansible_unsafe": "20260121T144856147253"
+        },
+        "iso8601_basic_short": {
+            "__ansible_unsafe": "20260121T144856"
+        },
+        "iso8601_micro": {
+            "__ansible_unsafe": "2026-01-21T14:48:56.147253Z"
+        },
+        "minute": {
+            "__ansible_unsafe": "48"
+        },
+        "month": {
+            "__ansible_unsafe": "01"
+        },
+        "second": {
+            "__ansible_unsafe": "56"
+        },
+        "time": {
+            "__ansible_unsafe": "14:48:56"
+        },
+        "tz": {
+            "__ansible_unsafe": "UTC"
+        },
+        "tz_dst": {
+            "__ansible_unsafe": "UTC"
+        },
+        "tz_offset": {
+            "__ansible_unsafe": "+0000"
+        },
+        "weekday": {
+            "__ansible_unsafe": "Wednesday"
+        },
+        "weekday_number": {
+            "__ansible_unsafe": "3"
+        },
+        "weeknumber": {
+            "__ansible_unsafe": "03"
+        },
+        "year": {
+            "__ansible_unsafe": "2026"
+        }
+    },
+    "ansible_default_ipv4": {
+        "address": {
+            "__ansible_unsafe": "10.10.0.122"
+        },
+        "alias": {
+            "__ansible_unsafe": "eth0"
+        },
+        "broadcast": {
+            "__ansible_unsafe": "10.10.0.255"
+        },
+        "gateway": {
+            "__ansible_unsafe": "10.10.0.1"
+        },
+        "interface": {
+            "__ansible_unsafe": "eth0"
+        },
+        "macaddress": {
+            "__ansible_unsafe": "fa:16:3e:34:b8:7c"
+        },
+        "mtu": 1450,
+        "netmask": {
+            "__ansible_unsafe": "255.255.255.0"
+        },
+        "network": {
+            "__ansible_unsafe": "10.10.0.0"
+        },
+        "prefix": {
+            "__ansible_unsafe": "24"
+        },
+        "type": {
+            "__ansible_unsafe": "ether"
+        }
+    },
+    "ansible_default_ipv6": {},
+    "ansible_distribution": {
+        "__ansible_unsafe": "Rocky"
+    },
+    "ansible_distribution_file_parsed": true,
+    "ansible_distribution_file_path": {
+        "__ansible_unsafe": "/etc/redhat-release"
+    },
+    "ansible_distribution_file_variety": {
+        "__ansible_unsafe": "RedHat"
+    },
+    "ansible_distribution_major_version": {
+        "__ansible_unsafe": "9"
+    },
+    "ansible_distribution_release": {
+        "__ansible_unsafe": "Blue Onyx"
+    },
+    "ansible_distribution_version": {
+        "__ansible_unsafe": "9.4"
+    },
+    "ansible_dns": {
+        "nameservers": [
+            {
+                "__ansible_unsafe": "169.254.25.10"
+            },
+            {
+                "__ansible_unsafe": "10.10.0.3"
+            },
+            {
+                "__ansible_unsafe": "10.10.0.2"
+            },
+            {
+                "__ansible_unsafe": "10.10.1.3"
+            },
+            {
+                "__ansible_unsafe": "10.10.1.2"
+            }
+        ],
+        "options": {
+            "attempts": {
+                "__ansible_unsafe": "2"
+            },
+            "ndots": {
+                "__ansible_unsafe": "2"
+            },
+            "timeout": {
+                "__ansible_unsafe": "2"
+            }
+        },
+        "search": [
+            {
+                "__ansible_unsafe": "default.svc.cluster.local"
+            },
+            {
+                "__ansible_unsafe": "svc.cluster.local"
+            }
+        ]
+    },
+    "ansible_domain": {
+        "__ansible_unsafe": ""
+    },
+    "ansible_effective_group_id": 0,
+    "ansible_effective_user_id": 0,
+    "ansible_env": {
+        "HOME": {
+            "__ansible_unsafe": "/root"
+        },
+        "LANG": {
+            "__ansible_unsafe": "en_US.UTF-8"
+        },
+        "LOGNAME": {
+            "__ansible_unsafe": "root"
+        },
+        "MAIL": {
+            "__ansible_unsafe": "/var/mail/root"
+        },
+        "PATH": {
+            "__ansible_unsafe": "/sbin:/bin:/usr/sbin:/usr/bin"
+        },
+        "PWD": {
+            "__ansible_unsafe": "/home/rocky"
+        },
+        "SHELL": {
+            "__ansible_unsafe": "/bin/bash"
+        },
+        "SHLVL": {
+            "__ansible_unsafe": "0"
+        },
+        "SUDO_COMMAND": {
+            "__ansible_unsafe": "/bin/sh -c echo BECOME-SUCCESS-tbkljcrcgbqrbaufklzhrbhflpablqdk ; /usr/bin/python3.9"
+        },
+        "SUDO_GID": {
+            "__ansible_unsafe": "1000"
+        },
+        "SUDO_UID": {
+            "__ansible_unsafe": "1000"
+        },
+        "SUDO_USER": {
+            "__ansible_unsafe": "rocky"
+        },
+        "TERM": {
+            "__ansible_unsafe": "unknown"
+        },
+        "USER": {
+            "__ansible_unsafe": "root"
+        },
+        "_": {
+            "__ansible_unsafe": "/usr/bin/python3.9"
+        }
+    },
+    "ansible_fips": false,
+    "ansible_fqdn": {
+        "__ansible_unsafe": "d-master01-proto-d"
+    },
+    "ansible_host": "131.175.204.36",
+    "ansible_hostname": {
+        "__ansible_unsafe": "d-master01-proto-d"
+    },
+    "ansible_kernel": {
+        "__ansible_unsafe": "5.14.0-427.20.1.el9_4.x86_64"
+    },
+    "ansible_kernel_version": {
+        "__ansible_unsafe": "#1 SMP PREEMPT_DYNAMIC Fri Jun 7 14:51:39 UTC 2024"
+    },
+    "ansible_local": {},
+    "ansible_lsb": {},
+    "ansible_machine": {
+        "__ansible_unsafe": "x86_64"
+    },
+    "ansible_machine_id": {
+        "__ansible_unsafe": "37b8621380cb4a8d9b0389ef59c0d706"
+    },
+    "ansible_memtotal_mb": 30081,
+    "ansible_nodename": {
+        "__ansible_unsafe": "d-master01-proto-d"
+    },
+    "ansible_os_family": {
+        "__ansible_unsafe": "RedHat"
+    },
+    "ansible_pkg_mgr": {
+        "__ansible_unsafe": "dnf"
+    },
+    "ansible_proc_cmdline": {
+        "BOOT_IMAGE": {
+            "__ansible_unsafe": "(hd0,gpt3)/vmlinuz-5.14.0-427.20.1.el9_4.x86_64"
+        },
+        "console": {
+            "__ansible_unsafe": "ttyS0,115200n8"
+        },
+        "crashkernel": {
+            "__ansible_unsafe": "auto"
+        },
+        "net.ifnames": {
+            "__ansible_unsafe": "0"
+        },
+        "no_timer_check": true,
+        "root": {
+            "__ansible_unsafe": "UUID=6fdeada6-252f-4926-8c57-6de3f42a467a"
+        }
+    },
+    "ansible_python": {
+        "executable": {
+            "__ansible_unsafe": "/usr/bin/python3.9"
+        },
+        "has_sslcontext": true,
+        "type": {
+            "__ansible_unsafe": "cpython"
+        },
+        "version": {
+            "major": 3,
+            "micro": 18,
+            "minor": 9,
+            "releaselevel": {
+                "__ansible_unsafe": "final"
+            },
+            "serial": 0
+        },
+        "version_info": [
+            3,
+            9,
+            18,
+            {
+                "__ansible_unsafe": "final"
+            },
+            0
+        ]
+    },
+    "ansible_python_version": {
+        "__ansible_unsafe": "3.9.18"
+    },
+    "ansible_real_group_id": 0,
+    "ansible_real_user_id": 0,
+    "ansible_selinux": {
+        "config_mode": {
+            "__ansible_unsafe": "permissive"
+        },
+        "mode": {
+            "__ansible_unsafe": "permissive"
+        },
+        "policyvers": 33,
+        "status": {
+            "__ansible_unsafe": "enabled"
+        },
+        "type": {
+            "__ansible_unsafe": "targeted"
+        }
+    },
+    "ansible_selinux_python_present": true,
+    "ansible_service_mgr": {
+        "__ansible_unsafe": "systemd"
+    },
+    "ansible_ssh_host_key_ecdsa_public": {
+        "__ansible_unsafe": "AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBCIq06FCVn2OzejQEEfqQm5lbCrnOibM8Gf6zykiJ3tMex8zP6yut5mbcEpk9thmJ3lUXqWoycyn9TYJVuGwAbU="
+    },
+    "ansible_ssh_host_key_ecdsa_public_keytype": {
+        "__ansible_unsafe": "ecdsa-sha2-nistp256"
+    },
+    "ansible_ssh_host_key_ed25519_public": {
+        "__ansible_unsafe": "AAAAC3NzaC1lZDI1NTE5AAAAIBS/jff3w9kp7zc0gINBnRw9zI/CzrbTzJVK4vpIIVDy"
+    },
+    "ansible_ssh_host_key_ed25519_public_keytype": {
+        "__ansible_unsafe": "ssh-ed25519"
+    },
+    "ansible_ssh_host_key_rsa_public": {
+        "__ansible_unsafe": "AAAAB3NzaC1yc2EAAAADAQABAAABgQCRSD1HJfjb75ufKO84eexZBc0Jf28EEzjUvxKvJAKD0LSduk6iO9rzDCNZPuGm+WOA2xXLmaIeEctFrMCDjje6zZcNlzb21jB4Xtf2KROVKu2paeNaOoUdAB3OwTcJUUT2L/1NxnVBfieTVG21893pgNANdAyrLlkJq+Lmc09l3mpKXUMTPcgyLOzYlHdfQI9JpqwkIUx8lmEzJLjNM95A/2yxIN4TDvKF9Uw/lsMdIV5PBRbI30oWmlmfuzQ6xZtC6KSToicg+YNDhy7iiZW6EdMz3aHKEJGelEaAyCn8OOrB8+60nPtqxFXNX+XUFTMStCZKGHfUVR1onaE6Mfgn713Rubzk7kN2Fpkk2E1Hu/5hq0Xmzc/vMCs/zHE6mlOTGyk0E5YRWGOr9LWisNivg0UKV36eWEq4KoiIcn/UGdQ0IQrPsPFeiX+/0UneXBreMq5K+RTZCvS76uZ+l2ovq0iaAlett+41hr2xFYxnMIdTaB1hF/on9bYlig/dFu8="
+    },
+    "ansible_ssh_host_key_rsa_public_keytype": {
+        "__ansible_unsafe": "ssh-rsa"
+    },
+    "ansible_swaptotal_mb": 0,
+    "ansible_system": {
+        "__ansible_unsafe": "Linux"
+    },
+    "ansible_system_capabilities": [],
+    "ansible_system_capabilities_enforced": {
+        "__ansible_unsafe": "False"
+    },
+    "ansible_user": "rocky",
+    "ansible_user_dir": {
+        "__ansible_unsafe": "/root"
+    },
+    "ansible_user_gecos": {
+        "__ansible_unsafe": "root"
+    },
+    "ansible_user_gid": 0,
+    "ansible_user_id": {
+        "__ansible_unsafe": "root"
+    },
+    "ansible_user_shell": {
+        "__ansible_unsafe": "/bin/bash"
+    },
+    "ansible_user_uid": 0,
+    "ansible_userspace_architecture": {
+        "__ansible_unsafe": "x86_64"
+    },
+    "ansible_userspace_bits": {
+        "__ansible_unsafe": "64"
+    },
+    "argocd_enabled": false,
+    "audit_log_maxage": 30,
+    "audit_log_maxbackups": 10,
+    "audit_log_maxsize": 100,
+    "audit_log_path": "/var/log/kube-apiserver-log.json",
+    "authorization_modes": [
+        "Node",
+        "RBAC"
+    ],
+    "auto_renew_certificates": false,
+    "bin_dir": "/usr/local/bin",
+    "calico_cni_name": "k8s-pod-network",
+    "calico_pool_blocksize": 26,
+    "cert_manager_enabled": false,
+    "cilium_l2announcements": false,
+    "cluster_name": "cluster.local",
+    "consul_is_server": false,
+    "container_manager": "containerd",
+    "coredns_k8s_external_zone": "k8s_external.local",
+    "credentials_dir": "{{ inventory_dir }}/credentials",
+    "default_kubelet_config_dir": "{{ kube_config_dir }}/dynamic_kubelet_dir",
+    "deploy_netchecker": false,
+    "discovered_interpreter_python": {
+        "__ansible_unsafe": "/usr/bin/python3.9"
+    },
+    "dns_domain": "{{ cluster_name }}",
+    "dns_mode": "coredns",
+    "docker_bin_dir": "/usr/bin",
+    "docker_container_storage_setup": false,
+    "docker_daemon_graph": "/var/lib/docker",
+    "docker_dns_servers_strict": false,
+    "docker_iptables_enabled": "false",
+    "docker_log_opts": "--log-opt max-size=50m --log-opt max-file=5",
+    "docker_rpm_keepcache": 1,
+    "enable_coredns_k8s_endpoint_pod_names": false,
+    "enable_coredns_k8s_external": false,
+    "enable_nat_default_gateway": true,
+    "enable_nodelocaldns": true,
+    "enable_nodelocaldns_secondary": false,
+    "etcd_data_dir": "/var/lib/etcd",
+    "etcd_deployment_type": "host",
+    "event_ttl_duration": "1h0m0s",
+    "flannel_interface_regexp": "10\\\\.10\\\\.1\\\\.\\\\d{1,3}",
+    "flavor": {
+        "id": "7c0be49d-ff87-4199-ab54-9a8746acb87d",
+        "name": "fl.ada.s"
+    },
+    "gateway_api_enabled": false,
+    "gather_subset": [
+        {
+            "__ansible_unsafe": "!all"
+        }
+    ],
+    "helm_enabled": true,
+    "host_domain": "novalocal",
+    "id": "37b86213-80cb-4a8d-9b03-89ef59c0d706",
+    "image": {
+        "id": "b2c4ed94-c8bd-4b46-89fe-4d6e7326c521",
+        "name": "Rocky Linux 9.4"
+    },
+    "ingress_alb_enabled": false,
+    "ingress_nginx_enabled": false,
+    "ingress_publish_status_address": "",
+    "ip": "10.10.1.36",
+    "k8s_image_pull_policy": "IfNotPresent",
+    "kata_containers_enabled": false,
+    "key_pair": "kubernetes-proto-d",
+    "kube_api_anonymous_auth": true,
+    "kube_apiserver_ip": "{{ kube_service_subnets.split(',') | first | ansible.utils.ipaddr('net') | ansible.utils.ipaddr(1) | ansible.utils.ipaddr('address') }}",
+    "kube_apiserver_port": 6443,
+    "kube_apiserver_request_timeout": "120s",
+    "kube_apiserver_service_account_lookup": true,
+    "kube_cert_dir": "{{ kube_config_dir }}/ssl",
+    "kube_cert_group": "kube-cert",
+    "kube_config_dir": "/etc/kubernetes",
+    "kube_encrypt_secret_data": false,
+    "kube_log_level": 2,
+    "kube_manifest_dir": "{{ kube_config_dir }}/manifests",
+    "kube_network_node_prefix": 24,
+    "kube_network_node_prefix_ipv6": 120,
+    "kube_network_plugin": "flannel",
+    "kube_network_plugin_multus": false,
+    "kube_ovn_default_gateway_check": true,
+    "kube_ovn_default_logical_gateway": false,
+    "kube_ovn_default_vlan_id": 100,
+    "kube_ovn_dpdk_enabled": false,
+    "kube_ovn_enable_external_vpc": true,
+    "kube_ovn_enable_lb": true,
+    "kube_ovn_enable_np": true,
+    "kube_ovn_enable_ssl": false,
+    "kube_ovn_encap_checksum": true,
+    "kube_ovn_external_address": "8.8.8.8",
+    "kube_ovn_external_address_ipv6": "2400:3200::1",
+    "kube_ovn_external_dns": "alauda.cn",
+    "kube_ovn_hw_offload": false,
+    "kube_ovn_ic_autoroute": true,
+    "kube_ovn_ic_dbhost": "127.0.0.1",
+    "kube_ovn_ic_enable": false,
+    "kube_ovn_ic_zone": "kubernetes",
+    "kube_ovn_network_type": "geneve",
+    "kube_ovn_node_switch_cidr": "100.64.0.0/16",
+    "kube_ovn_node_switch_cidr_ipv6": "fd00:100:64::/64",
+    "kube_ovn_pod_nic_type": "veth_pair",
+    "kube_ovn_traffic_mirror": false,
+    "kube_ovn_tunnel_type": "geneve",
+    "kube_ovn_vlan_name": "product",
+    "kube_owner": "kube",
+    "kube_pods_subnet": "192.168.48.0/20",
+    "kube_pods_subnet_ipv6": "fd85:ee78:d8a6:8607::1:0000/112",
+    "kube_proxy_mode": "ipvs",
+    "kube_proxy_nodeport_addresses": "{%- if kube_proxy_nodeport_addresses_cidr is defined -%} [{{ kube_proxy_nodeport_addresses_cidr }}] {%- else -%} [] {%- endif -%}",
+    "kube_proxy_strict_arp": true,
+    "kube_script_dir": "{{ bin_dir }}/kubernetes-scripts",
+    "kube_service_addresses": "192.168.32.0/20",
+    "kube_service_addresses_ipv6": "fd85:ee78:d8a6:8607::1000/116",
+    "kube_token_auth": true,
+    "kube_token_dir": "{{ kube_config_dir }}/tokens",
+    "kube_vip_enabled": false,
+    "kube_webhook_token_auth": false,
+    "kube_webhook_token_auth_url_skip_tls_verify": false,
+    "kubeadm_certificate_key": "{{ lookup('password', credentials_dir + '/kubeadm_certificate_key.creds length=64 chars=hexdigits') | lower }}",
+    "kubeadm_patches": [],
+    "kubeadm_patches_dir": "{{ kube_config_dir }}/patches",
+    "kubeconfig_localhost": true,
+    "kubeconfig_localhost_ansible_host": true,
+    "kubectl_localhost": false,
+    "kubernetes_audit": true,
+    "loadbalancer_apiserver_healthcheck_port": 8081,
+    "loadbalancer_apiserver_port": 6443,
+    "loadbalancer_apiserver_type": "nginx",
+    "local_path_provisioner_enabled": false,
+    "local_release_dir": "/tmp/releases",
+    "local_volume_provisioner_enabled": false,
+    "macvlan_interface": "eth1",
+    "main_access_ip": {
+        "__ansible_unsafe": "10.10.1.36"
+    },
+    "main_access_ips": [
+        {
+            "__ansible_unsafe": "10.10.1.36"
+        }
+    ],
+    "main_ip": {
+        "__ansible_unsafe": "10.10.1.36"
+    },
+    "main_ips": [
+        {
+            "__ansible_unsafe": "10.10.1.36"
+        }
+    ],
+    "metadata": {
+        "%": 4,
+        "depends_on": " db6408c0-c33d-4e0e-a6ca-78418c1e21f1 ",
+        "kubespray_groups": "etcd,kube_control_plane,,k8s_cluster",
+        "ssh_user": "rocky",
+        "use_access_ip": "0"
+    },
+    "metallb_enabled": false,
+    "metallb_namespace": "metallb-system",
+    "metallb_speaker_enabled": "{{ metallb_enabled }}",
+    "metrics_server_enabled": false,
+    "module_setup": true,
+    "ndots": 2,
+    "network": [
+        {
+            "access_network": false,
+            "fixed_ip_v4": "10.10.0.122",
+            "fixed_ip_v6": "",
+            "floating_ip": "",
+            "mac": "fa:16:3e:34:b8:7c",
+            "name": "D-Access",
+            "port": "3b3b108a-319f-4122-bb39-b06fea8b40d6",
+            "uuid": "d807475c-039a-4e9b-bcd3-c7c2c90a1da9"
+        },
+        {
+            "access_network": false,
+            "fixed_ip_v4": "10.10.1.36",
+            "fixed_ip_v6": "",
+            "floating_ip": "",
+            "mac": "fa:16:3e:98:b9:31",
+            "name": "D-Cluster",
+            "port": "8fbce377-5623-4be9-8b6d-1fb26f4dca5a",
+            "uuid": "b2c197f1-6ce2-47e0-afaf-1c53f8a7b0b4"
+        }
+    ],
+    "no_proxy_exclude_workers": false,
+    "node_feature_discovery_enabled": false,
+    "nodelocaldns_bind_metrics_host_ip": false,
+    "nodelocaldns_health_port": 9254,
+    "nodelocaldns_ip": "169.254.25.10",
+    "nodelocaldns_second_health_port": 9256,
+    "nodelocaldns_secondary_skew_seconds": 5,
+    "ntp_enabled": false,
+    "ntp_manage_config": false,
+    "ntp_servers": [
+        "0.pool.ntp.org iburst",
+        "1.pool.ntp.org iburst",
+        "2.pool.ntp.org iburst",
+        "3.pool.ntp.org iburst"
+    ],
+    "persistent_volumes_enabled": false,
+    "port_id": "3b3b108a-319f-4122-bb39-b06fea8b40d6",
+    "private_ipv4": "10.10.1.36",
+    "provider": "openstack",
+    "public_ipv4": "10.10.1.36",
+    "publicly_routable": true,
+    "region": "RegionOne",
+    "registry_enabled": false,
+    "remove_anonymous_access": false,
+    "resolvconf_mode": "host_resolvconf",
+    "retry_stagger": 5,
+    "role": "none",
+    "security_groups": [
+        "proto-d-k8s",
+        "proto-d-master-secgroup",
+        "proto-d-master-secgroup-2"
+    ],
+    "skydns_server": "{{ kube_service_subnets.split(',') | first | ansible.utils.ipaddr('net') | ansible.utils.ipaddr(3) | ansible.utils.ipaddr('address') }}",
+    "skydns_server_secondary": "{{ kube_service_subnets.split(',') | first | ansible.utils.ipaddr('net') | ansible.utils.ipaddr(4) | ansible.utils.ipaddr('address') }}",
+    "unsafe_show_logs": false,
+    "use_host_domain": true,
+    "volume_cross_zone_attachment": false
+}

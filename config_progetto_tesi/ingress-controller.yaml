@@ -1,0 +1,29 @@
+kind: DaemonSet
+
+# allowSnippetAnnotations: true
+
+daemonset:
+  useHostPort: false
+# permit to run on master nodes
+tolerations:
+- key: "node-role.kubernetes.io/control-plane"
+  operator: "Exists"
+  effect: "NoSchedule"
+
+# force to run on master nodes
+affinity:
+  nodeAffinity:
+    requiredDuringSchedulingIgnoredDuringExecution:
+      nodeSelectorTerms:
+      - matchExpressions:
+        - key: kubernetes.io/hostname
+          operator: In
+          values:
+          - "d-master01-proto-d"
+
+controller:
+  service:
+    type: LoadBalancer
+    loadBalancerClass: "kube-vip-0"
+    annotations:
+      "kube-vip.io/loadbalancerIPs": "10.10.1.101"

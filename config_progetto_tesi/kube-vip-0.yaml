@@ -1,0 +1,35 @@
+affinity:
+  nodeAffinity:
+    requiredDuringSchedulingIgnoredDuringExecution:
+      nodeSelectorTerms:
+      - matchExpressions:
+        - key: kubernetes.io/hostname
+          operator: In
+          values:
+          - d-master01-proto-d
+
+
+nameOverride: "kube-vip-0"
+
+#image:
+#  repository: ghcr.io/kube-vip/kube-vip
+#  pullPolicy: IfNotPresent
+
+# Check https://kube-vip.io/docs/installation/flags/
+env:
+  address: "10.10.1.101"
+  vip_interface: "eth1"
+  vip_arp: "true"
+  lb_enable: "true"
+  lb_port: "6443"
+  vip_cidr: "32"
+  cp_enable: "false"
+  svc_enable: "true"
+  svc_election: "false"
+  vip_leaderelection: "false"
+  vip_loglevel: "5"
+  lb_class_name: "kube-vip-0"
+  lb_class_only: "true"
+  prometheus_server: ":2112"
+  svc_leasename: "svc-vip-0"
+

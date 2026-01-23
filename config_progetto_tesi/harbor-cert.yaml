@@ -1,0 +1,15 @@
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: harbor-cert
+  namespace: d-infra
+spec:
+  secretName: harbor.d-proto.local-tls
+  issuerRef:
+    name: internal-ca-issuer
+    kind: ClusterIssuer
+  commonName: harbor.d-proto.local
+  dnsNames:
+    - harbor.d-proto.local
+
+

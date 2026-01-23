@@ -1,0 +1,51 @@
+externalURL: https://harbor.d-proto.local
+
+#jobservice:
+#  secret: #
+#core:
+#  secretKey: #
+#  secret: #
+#  csrfKey: #
+
+
+#registry:
+#  secret: #
+
+persistence:
+  enabled: true
+  persistentVolumeClaim:
+    registry:
+      size: 1Gi
+      storageClass: "rook-ceph-block"
+    redis:
+      size: 1Gi
+      storageClass: "rook-ceph-block"
+    database:
+      size: 1Gi
+      storageClass: "rook-ceph-block"
+    jobservice:
+      jobLog:
+        size: 1Gi
+        storageClass: "rook-ceph-block"
+    trivy:
+      size: 500Mi
+      storageClass: "rook-ceph-block"
+
+#adminPassword: #
+
+internalTLS:
+  enabled: true
+
+expose:
+  type: ingress
+
+  tls:
+    enabled: true
+    certSource: secret
+    secret:
+      secretName: "harbor.d-proto.local-tls"
+
+  ingress:
+    className: "nginx"
+    hosts:
+      core: harbor.d-proto.local
